@@ -1,0 +1,3 @@
+C:\Users\Ai\Desktop\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\win-x64\MediStock.pdb
+C:\Users\Ai\Desktop\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\win-x64\config.json
+C:\Users\Ai\Desktop\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\win-x64\MediStock.exe

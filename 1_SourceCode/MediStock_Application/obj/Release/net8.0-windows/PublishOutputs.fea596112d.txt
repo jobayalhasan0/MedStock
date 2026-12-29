@@ -1,0 +1,9 @@
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\MediStock.exe
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\config.json
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\MediStock.dll
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\MediStock.deps.json
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\MediStock.runtimeconfig.json
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\MediStock.pdb
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\publish\Npgsql.dll

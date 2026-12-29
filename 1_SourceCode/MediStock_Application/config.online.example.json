@@ -1,0 +1,9 @@
+{
+  "ConnectionUrl": "postgresql://USER:PASSWORD@HOST.neon.tech/DBNAME?sslmode=require",
+  "ExpiryWarningDays": 90,
+  "PgBin": "",
+  "SeedDemoData": true,
+  "ShopName": "My Pharmacy",
+  "ShopAddress": "Dhaka, Bangladesh",
+  "ShopPhone": "01580442329"
+}

@@ -1,0 +1,16 @@
+{
+  "Host": "localhost",
+  "Port": 5432,
+  "Database": "medistock",
+  "User": "postgres",
+  "Password": "12345",
+  "ConnectionUrl": "",
+  "SslMode": "Prefer",
+  "CreateDatabase": true,
+  "ExpiryWarningDays": 90,
+  "PgBin": "",
+  "SeedDemoData": true,
+  "ShopName": "My Pharmacy",
+  "ShopAddress": "Dhaka, Bangladesh",
+  "ShopPhone": "01580442329"
+}

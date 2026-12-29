@@ -1,0 +1,8 @@
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\win-x64\app.publish\MediStock.pdb
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\win-x64\app.publish\D3DCompiler_47_cor3.dll
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\win-x64\app.publish\PenImc_cor3.dll
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\win-x64\app.publish\PresentationNative_cor3.dll
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\win-x64\app.publish\vcruntime140_cor3.dll
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\win-x64\app.publish\wpfgfx_cor3.dll
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\win-x64\app.publish\config.json
+C:\Users\Ai\Desktop\MediStock_Submission\MediStock_Submission\1_SourceCode\MediStock_Application\bin\Release\net8.0-windows\win-x64\app.publish\MediStock.exe
